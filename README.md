@@ -1,2 +1,17 @@
-# phantom-terminal
-👻 A spooky-simple CLI task manager
+# 👻 ترمینال فانتوم (Phantom Terminal)
+
+یک مدیر وظیفه (Task Manager) ساده، سریع و رمزآلود برای ترمینال!
+
+## ✨ امکانات
+- ➕ اضافه کردن کار جدید
+- 📋 مشاهده لیست کارها
+- ✅ تیک زدن کارهای انجام شده
+- 🗑️ حذف کارهای اضافی
+- 💾 ذخیره‌سازی خودکار در فایل JSON
+
+## 🚀 نصب و راه‌اندازی
+
+برای نصب این برنامه، کافیه پایتون (نسخه 3.8 به بالا) روی سیستم‌ت نصب باشه. بعد توی ترمینال (CMD یا Terminal) این دستور رو بزن:
+
+```bash
+pip install git+https://github.com/iliyafantomx-byte/phantom-terminal.git
